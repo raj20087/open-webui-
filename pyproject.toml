@@ -141,7 +141,7 @@ all = [
     "oracledb==3.4.2",
     # "colbert-ai==0.2.22",  # optional: install manually if using ColBERT reranking (jinaai/jina-colbert-v2)
 
-    "azure-search-documents==12.0.0",
+    "azure-search-documents==12.1.0",
 ]
 
 [project.scripts]
