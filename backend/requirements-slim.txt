@@ -48,7 +48,7 @@ hiredis==3.4.2
 
 python-dateutil==2.9.0.post0
 
-loguru==0.7.3
+loguru==0.8.0
 
 # AI libraries
 tiktoken==0.13.0
